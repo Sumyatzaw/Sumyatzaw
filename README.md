@@ -67,6 +67,8 @@ I enjoy transforming complex data into meaningful insights that support better b
 | --- | --- |
 | [US Retail Product Sales — EDA](https://github.com/Sumyatzaw/retail-sales-eda) | Exploratory data analysis of 200,000 US retail orders (Jan 2023–Dec 2024), answering 8 business questions on revenue, profit, and customer behaviour. |
 | [Airline Customer Satisfaction — ML Classification](https://github.com/Sumyatzaw/airline-customer-satisfaction-ml) | Machine learning pipeline to predict airline customer satisfaction. Best model: Random Forest, 0.95 accuracy on the test set. |
+| [Customer-Support Intent Understanding — NLP Pipeline](https://github.com/Sumyatzaw/customer-support-nlp-pipeline) | End-to-end NLP pipeline on the Bitext dataset: intent classification (27 intents), category routing, confidence-gated automation, and response retrieval. |
+| [Day-Ahead Electricity Load Forecasting — Deep Learning](https://github.com/Sumyatzaw/morocco-electricity-load-forecasting) | Keras/TensorFlow MLP, CNN, and GRU models forecasting day-ahead electricity load for four Moroccan cities, benchmarked honestly against naive rules and ridge regression. |
 
 ## 🏆 Highlights
 
